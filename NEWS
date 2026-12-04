@@ -3,6 +3,8 @@ Changelog for s6-networking.
 In 2.8.1.0
 ----------
 
+ - Bugfixes.
+ - Addition of a (very) small Code of Conduct in CONTRIBUTING.
  - New options to s6-tcpserver-access: -A, -a.
 Used to control default policy if a client matches no rule.
  - New -A, -a options to s6-tlsserver to mirror them.
