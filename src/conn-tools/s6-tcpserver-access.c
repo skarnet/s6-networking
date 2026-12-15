@@ -126,6 +126,7 @@ int main (int argc, char const *const *argv)
     argc -= golc ; argv += golc ;
     if (!argc) dieusage() ;
   }
+  if (!*argv[0]) dieusage() ;
 
   if (wgola[GOLA_VERBOSITY])
   {
@@ -138,9 +139,6 @@ int main (int argc, char const *const *argv)
     if (!uint0_scan(wgola[GOLA_TIMEOUT], &timeout)) dieusage() ;
     if (timeout) tain_from_millisecs(&deadline, timeout) ;
   }
-
-  if (!argc) dieusage() ;
-  if (!*argv[0]) dieusage() ;
 
   proto = getenv("PROTO") ;
   if (!proto) strerr_dienotset(100, "PROTO") ;
